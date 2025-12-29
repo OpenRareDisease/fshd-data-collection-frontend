@@ -1,0 +1,105 @@
+.category-uploader {
+  margin-bottom: 24px;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+
+  &:hover {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  }
+
+  .category-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #f0f0f0;
+
+    .category-icon {
+      width: 48px;
+      height: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 12px;
+      margin-right: 16px;
+      flex-shrink: 0;
+    }
+
+    .category-info {
+      flex: 1;
+      min-width: 0;
+
+      .category-title {
+        font-size: 18px;
+        font-weight: 600;
+        color: #262626;
+        margin-bottom: 4px;
+
+        .ant-badge {
+          .ant-badge-count {
+            box-shadow: none;
+          }
+        }
+
+        span {
+          margin-right: 8px;
+        }
+      }
+
+      .category-description {
+        font-size: 14px;
+        color: #8c8c8c;
+        line-height: 1.5;
+      }
+    }
+
+    .guide-button {
+      flex-shrink: 0;
+      padding: 4px 12px;
+      color: #1890ff;
+
+      &:hover {
+        background: #e6f7ff;
+      }
+    }
+  }
+
+  .category-body {
+    // ImageUploader 样式由其自身控制
+  }
+}
+
+// 移动端适配
+@media (max-width: 576px) {
+  .category-uploader {
+    .category-header {
+      flex-wrap: wrap;
+
+      .category-icon {
+        width: 40px;
+        height: 40px;
+        margin-right: 12px;
+      }
+
+      .category-info {
+        flex: 1;
+        min-width: 0;
+
+        .category-title {
+          font-size: 16px;
+        }
+
+        .category-description {
+          font-size: 13px;
+        }
+      }
+
+      .guide-button {
+        width: 100%;
+        margin-top: 12px;
+        justify-content: center;
+      }
+    }
+  }
+}

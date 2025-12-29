@@ -1,0 +1,123 @@
+{
+  "_comment": "English translations - Reserved for future expansion",
+  "app": {
+    "title": "FSHD Image Recognition Tool"
+  },
+  "common": {
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "submit": "Submit",
+    "close": "Close",
+    "delete": "Delete",
+    "retake": "Retake",
+    "view": "View",
+    "next": "Next",
+    "previous": "Previous",
+    "upload": "Upload",
+    "loading": "Loading...",
+    "uploading": "Uploading...",
+    "analyzing": "Analyzing...",
+    "success": "Success",
+    "error": "Error",
+    "warning": "Warning"
+  },
+  "header": {
+    "menu": "Menu",
+    "help": "Help",
+    "guide": "Shooting Guide"
+  },
+  "upload": {
+    "title": "Image Collection",
+    "subtitle": "Please upload or take photos of relevant areas according to the guide",
+    "systemReady": "System Ready",
+    "privacyNotice": "All uploaded data is processed with end-to-end encryption",
+    "dragTip": "Drag images here, or click to upload",
+    "clickTip": "Click to take photo or select image",
+    "fileSizeLimit": "Maximum 5MB per image",
+    "fileTypeLimit": "Supports JPG, JPEG, PNG formats",
+    "maxFiles": "Upload up to {{count}} images",
+    "startAnalysis": "Start Analysis",
+    "uploadMoreImages": "Please upload at least one image"
+  },
+  "categories": {
+    "eye": {
+      "title": "Eye Symptoms",
+      "description": "Upload photos of forced eye closure and natural eye closure"
+    },
+    "mouth": {
+      "title": "Mouth Symptoms",
+      "description": "Upload photos of smiling, cheek puffing, lip pursing, etc."
+    },
+    "shoulder": {
+      "title": "Shoulder & Upper Limb Symptoms",
+      "description": "Upload photos of arm abduction and forward raise"
+    }
+  },
+  "guide": {
+    "title": "Shooting Guide",
+    "viewExamples": "View Examples",
+    "eye": {
+      "title": "Eye Symptoms",
+      "example1": {
+        "title": "Example 1: Incomplete Forced Eye Closure",
+        "desc1": "When the patient forcefully closes their eyes, eyelashes cannot be rolled into skin folds, remaining clearly visible and extending outward, but the palpebral fissure can close.",
+        "desc2": "When the patient forcefully closes their eyes and another person forcefully opens the eyelids, the eyelids of patients with orbicularis oculi muscle involvement can be opened."
+      },
+      "example2": {
+        "title": "Example 2: White Eye Exposure During Natural Closure",
+        "desc1": "When the subject relaxes and naturally closes their eyes, incomplete palpebral fissure closure may occur, exposing the whites of the eyes."
+      }
+    },
+    "mouth": {
+      "title": "Mouth Symptoms",
+      "example1": {
+        "title": "Example 1: Horizontal Smile",
+        "desc1": "When instructed to smile, due to weakness of the zygomaticus muscle that elevates the corners of the mouth, the patient's mouth corners cannot lift upward but stretch horizontally, presenting a flat expression."
+      },
+      "example2": {
+        "title": "Example 2: Cheek Puff Air Leakage, Inability to Puff Cheeks",
+        "desc1": "When instructed to close lips tightly, fill the oral cavity with air, and increase intraoral pressure to make both cheeks bulge outward, patients with orbicularis oris muscle involvement may experience air leakage or inability to puff cheeks.",
+        "desc2": "Difficulty pursing lips: When instructed to purse lips, forcefully contract the lips and push forward, patients may be unable to purse their lips."
+      },
+      "example3": {
+        "title": "Thickened Lips (Optional)",
+        "desc1": "The lower lip (sometimes including the upper lip) appears abnormally thickened and widened, often accompanied by some degree of eversion.",
+        "desc2": "Due to asymmetric involvement of the orbicularis oris muscle, cheek puffing is skewed to one side."
+      }
+    },
+    "shoulder": {
+      "title": "Shoulder & Upper Limb Symptoms",
+      "example1": {
+        "title": "Example: Winged Scapula",
+        "desc1": "When instructed to slowly raise arms forward or abduct to the sides, the patient's scapula rotates inward and upward, with the medial border or inferior angle of the scapula abnormally protruding, detaching from the posterior chest wall. Patients with upper limb involvement may have bilateral upper limb forward raise and abduction less than 180 degrees, while normal people can forward raise and lateral raise 180 degrees.",
+        "action1": "Guided action 1: Take photos with abduction less than 45 degrees to see if winged scapula exists.",
+        "action2": "Guided action 2: Forward raise both arms 80-90 degrees, observe for left-right asymmetry."
+      }
+    }
+  },
+  "result": {
+    "title": "Analysis Results",
+    "imageAnalysis": "Image Analysis",
+    "originalImage": "Original Image",
+    "heatmapAnalysis": "AI Heatmap Analysis",
+    "riskAssessment": "Risk Assessment",
+    "fshdRisk": "FSHD Risk Probability",
+    "highRisk": "High Risk",
+    "mediumRisk": "Medium Risk",
+    "lowRisk": "Low Risk",
+    "riskExplanation": "Risk Ratio Explanation",
+    "featuresDetected": "Detected Features",
+    "referralAdvice": "Referral Advice",
+    "referralDescription": "Based on the analysis results, we recommend visiting a specialist hospital for further examination.",
+    "findHospital": "Find Nearby Specialist Hospitals",
+    "downloadReport": "Download Report",
+    "newAnalysis": "New Analysis"
+  },
+  "errors": {
+    "uploadFailed": "Upload Failed",
+    "fileTooLarge": "File size exceeds 5MB",
+    "invalidFileType": "Unsupported file format",
+    "analysisFailed": "Analysis failed, please try again",
+    "networkError": "Network error, please check your connection"
+  }
+}

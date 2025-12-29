@@ -1,0 +1,122 @@
+{
+  "app": {
+    "title": "FSHD 图像识别工具"
+  },
+  "common": {
+    "confirm": "确认",
+    "cancel": "取消",
+    "submit": "提交",
+    "close": "关闭",
+    "delete": "删除",
+    "retake": "重拍",
+    "view": "查看",
+    "next": "下一步",
+    "previous": "上一步",
+    "upload": "上传",
+    "loading": "加载中...",
+    "uploading": "上传中...",
+    "analyzing": "分析中...",
+    "success": "成功",
+    "error": "错误",
+    "warning": "警告"
+  },
+  "header": {
+    "menu": "菜单",
+    "help": "帮助",
+    "guide": "拍摄指引"
+  },
+  "upload": {
+    "title": "图像采集",
+    "subtitle": "请按照指引上传或拍摄相关部位的照片",
+    "systemReady": "系统准备就绪",
+    "privacyNotice": "所有上传数据均经过端到端加密处理",
+    "dragTip": "拖拽图片到此处，或点击上传",
+    "clickTip": "点击拍照或选择图片",
+    "fileSizeLimit": "单张图片不超过 5MB",
+    "fileTypeLimit": "支持 JPG、JPEG、PNG 格式",
+    "maxFiles": "最多上传 {{count}} 张图片",
+    "startAnalysis": "开始分析",
+    "uploadMoreImages": "请至少上传一张图片"
+  },
+  "categories": {
+    "eye": {
+      "title": "闭眼表现",
+      "description": "上传用力闭眼和自然闭眼的照片"
+    },
+    "mouth": {
+      "title": "嘴部表现",
+      "description": "上传微笑、鼓腮、撅嘴等动作的照片"
+    },
+    "shoulder": {
+      "title": "肩部及上肢表现",
+      "description": "上传双臂外展、前平举的照片"
+    }
+  },
+  "guide": {
+    "title": "拍摄指引",
+    "viewExamples": "查看示例",
+    "eye": {
+      "title": "闭眼表现",
+      "example1": {
+        "title": "示例一：用力闭目不紧",
+        "desc1": "患者用力闭眼，睫毛无法被卷入皮肤褶皱中，闭眼时睫毛依然清晰可见、向外伸展，但睑裂可闭合。",
+        "desc2": "患者用力闭眼，另一个人在旁用力掰开眼睑（即眼皮），眼轮匝肌受累患者眼睑可被掰开。"
+      },
+      "example2": {
+        "title": "示例二：自然闭眼露白",
+        "desc1": "被检查者放松，自然闭眼，患者睑裂可出现闭合不全，出现眼白暴露。"
+      }
+    },
+    "mouth": {
+      "title": "嘴部表现",
+      "example1": {
+        "title": "示例一：横向微笑",
+        "desc1": "嘱被检查者微笑，由于抬高口角的颧肌无力，患者微笑时口角无法向上提升，而是向两侧拉伸，嘴部表现为水平的表情。"
+      },
+      "example2": {
+        "title": "示例二：鼓腮漏气、鼓腮不能",
+        "desc1": "嘱被检查者闭紧双唇，使口腔内充满空气，并增加口内压使两侧颊部向外隆起，患者口轮匝肌受累可以出现鼓腮漏气或不能鼓腮。",
+        "desc2": "撅嘴困难：嘱被检查者撅嘴，用力收缩口唇并向前用力努嘴，患者可出现不能撅嘴。"
+      },
+      "example3": {
+        "title": "嘴唇肥厚（备选项）",
+        "desc1": "下唇（有时也包括上唇）显得异常肥厚、增宽，且常伴有一定程度的外翻。",
+        "desc2": "由于口轮匝肌不对称受累，鼓腮歪向一边。"
+      }
+    },
+    "shoulder": {
+      "title": "肩部及上肢表现",
+      "example1": {
+        "title": "示例：翼状肩胛",
+        "desc1": "嘱被检查者慢慢将手臂向前举起或向两侧外展，患者的肩胛骨会向内、向上旋转，肩胛骨的内侧缘或下角异常突出，脱离后胸壁。上肢受累患者可出现双上肢前平举及外展小于180度，正常人可前平举及侧平举180度。",
+        "action1": "指导动作一：外展小于45度拍照，看是否存在翼状肩胛。",
+        "action2": "指导动作二：双臂前平举80-90度，观察是否存在左右不对称。"
+      }
+    }
+  },
+  "result": {
+    "title": "分析结果",
+    "imageAnalysis": "图像分析",
+    "originalImage": "原始图像",
+    "heatmapAnalysis": "AI 热图分析",
+    "riskAssessment": "风险评估",
+    "fshdRisk": "FSHD 风险概率",
+    "highRisk": "高风险",
+    "mediumRisk": "中风险",
+    "lowRisk": "低风险",
+    "riskExplanation": "风险比例说明",
+    "featuresDetected": "检测到的特征",
+    "referralAdvice": "转诊建议",
+    "referralDescription": "根据分析结果，建议您前往专科医院进行进一步检查。",
+    "findHospital": "查看附近的专科医院",
+    "downloadReport": "下载报告",
+    "newAnalysis": "新建分析"
+  },
+  "errors": {
+    "uploadFailed": "上传失败",
+    "fileTooLarge": "文件大小超过 5MB",
+    "invalidFileType": "不支持的文件格式",
+    "analysisFailed": "分析失败，请重试",
+    "networkError": "网络错误，请检查网络连接"
+  }
+}

@@ -1,0 +1,167 @@
+.image-uploader {
+  width: 100%;
+
+  .image-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 12px;
+    margin-bottom: 12px;
+
+    @media (max-width: 576px) {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+  }
+
+  .image-item {
+    position: relative;
+    aspect-ratio: 1;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #fafafa;
+
+    .image-preview {
+      width: 100%;
+      height: 100%;
+      position: relative;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .image-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0, 0, 0, 0.4);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+
+        .action-icon {
+          font-size: 20px;
+          color: #fff;
+          cursor: pointer;
+          padding: 8px;
+          border-radius: 4px;
+          transition: all 0.3s ease;
+
+          &:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: scale(1.1);
+          }
+
+          &.delete-icon:hover {
+            color: #ff4d4f;
+            background: rgba(255, 77, 79, 0.2);
+          }
+        }
+      }
+
+      &:hover .image-overlay {
+        opacity: 1;
+      }
+    }
+  }
+
+  .upload-trigger {
+    aspect-ratio: 1;
+    border: 2px dashed #d9d9d9;
+    border-radius: 8px;
+    background: #fafafa;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    &:hover {
+      border-color: #1890ff;
+      background: #e6f7ff;
+
+      .upload-icon {
+        color: #1890ff;
+      }
+    }
+
+    &:active {
+      transform: scale(0.98);
+    }
+
+    .upload-content {
+      text-align: center;
+      padding: 16px;
+    }
+
+    .upload-icon {
+      font-size: 32px;
+      color: #8c8c8c;
+      margin-bottom: 8px;
+      transition: color 0.3s ease;
+    }
+
+    .upload-text {
+      font-size: 14px;
+      color: #595959;
+
+      .upload-hint {
+        font-size: 12px;
+        color: #8c8c8c;
+        margin-top: 4px;
+      }
+    }
+
+    .mobile-upload {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+
+      button {
+        width: 100%;
+      }
+    }
+  }
+
+  .upload-tips {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    color: #8c8c8c;
+    padding: 8px 4px;
+
+    .tip-item {
+      &:last-child {
+        color: #1890ff;
+        font-weight: 500;
+      }
+    }
+  }
+}
+
+// 移动端优化
+@media (max-width: 576px) {
+  .image-uploader {
+    .upload-trigger {
+      .upload-icon {
+        font-size: 24px;
+      }
+
+      .upload-text {
+        font-size: 12px;
+      }
+    }
+
+    .upload-tips {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 4px;
+    }
+  }
+}
